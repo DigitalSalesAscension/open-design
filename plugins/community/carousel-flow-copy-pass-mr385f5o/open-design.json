@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "carousel-flow-copy-pass-mr385f5o",
+  "title": "Carousel Flow Copy Pass",
+  "version": "0.1.0",
+  "description": "Current objective: make every carousel scroll like a clear pre-landing-page argument. The landing page does the full sale; the carousel earns the click by making the problem and next step obvious.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
