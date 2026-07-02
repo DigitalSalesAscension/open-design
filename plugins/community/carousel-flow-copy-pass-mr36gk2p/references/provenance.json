@@ -1,0 +1,26 @@
+{
+  "candidateId": "1180d9a6-b3d9-4dcc-aab6-9f174612ce5c",
+  "projectId": "8cf6a1f3-c8c5-4bbd-9d8d-4d907ac41765",
+  "runId": "fbd01342-7bf3-483e-8265-9ff0a45ca71c",
+  "conversationId": "23f97560-f144-4ec1-8657-0ee165ef13f2",
+  "provenance": {
+    "summary": "Detected from CAROUSEL-FLOW-COPY-PASS.md, TRIAL-FUNNEL-CAROUSEL-V2-PLATE-MATRIX.md after a successful run.",
+    "detectedAt": 1782975988046
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "CAROUSEL-FLOW-COPY-PASS.md",
+      "label": "CAROUSEL-FLOW-COPY-PASS.md",
+      "size": 3071,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "TRIAL-FUNNEL-CAROUSEL-V2-PLATE-MATRIX.md",
+      "label": "TRIAL-FUNNEL-CAROUSEL-V2-PLATE-MATRIX.md",
+      "size": 2612,
+      "copied": true
+    }
+  ]
+}
